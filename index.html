@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#060a13">
+  <meta name="description" content="A 30 question reasoning test with a 10 minute limit, matched to your age group. See your report when you finish.">
+  <title>iqguru - 30 questions, 10 minutes</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="questions.js" defer></script>
+  <script src="scoring.js" defer></script>
+  <script src="motion.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#" data-home aria-label="iqguru home">
+        <img src="logo.svg" alt="" width="30" height="30">
+        <span>iqguru</span>
+      </a>
+      <span class="timer" id="timer" hidden aria-label="Time remaining">10:00</span>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="view" id="view-home">
+      <div class="shell hero">
+        <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>30 questions. 10 minutes.</p>
+        <h1 class="hero-title">
+          <span class="w">See</span> <span class="w">how</span> <span class="w"><em>your</em></span> <span class="w"><em>mind</em></span> <span class="w">handles</span> <span class="w"><span class="pressure">pressure<svg class="scribble" viewBox="0 0 220 16" preserveAspectRatio="none" aria-hidden="true"><path d="M3 10 C 42 3, 84 13, 126 6 S 196 12, 217 5"/></svg></span><span class="punct">.</span></span>
+        </h1>
+        <p class="lede">A timed reasoning test across numbers, logic, words, spatial thinking, and patterns. Finish all 30 questions to see your report.</p>
+        <div class="meta-row" aria-label="Test details">
+          <span>30 questions</span>
+          <span aria-hidden="true">&#183;</span>
+          <span>10 minutes</span>
+          <span aria-hidden="true">&#183;</span>
+          <span>5 sections</span>
+        </div>
+
+        <div class="hero-actions">
+          <button class="button primary" type="button" id="startBtn">Start the test</button>
+          <span class="quiet-note">Questions match your age group.</span>
+        </div>
+
+        <div class="resume" id="resumeBox" hidden>
+          <div>
+            <strong>You have a test in progress.</strong>
+            <p id="resumeText"></p>
+          </div>
+          <div class="resume-actions">
+            <button class="button primary small" type="button" id="resumeBtn">Resume</button>
+            <button class="button ghost small" type="button" id="restartBtn">Start over</button>
+          </div>
+        </div>
+
+        <p class="fine">Practice and entertainment only. This is not a clinical IQ assessment.</p>
+      </div>
+
+      <div class="shell block">
+        <h2>What the test covers</h2>
+        <div class="coverage">
+          <div class="coverage-row">
+            <div><h3>Numerical reasoning</h3><p>Number series and quick arithmetic patterns.</p></div>
+            <span class="coverage-count">6 questions</span>
+          </div>
+          <div class="coverage-row">
+            <div><h3>Logical reasoning</h3><p>Deduction, ordering, and judging conclusions.</p></div>
+            <span class="coverage-count">6 questions</span>
+          </div>
+          <div class="coverage-row">
+            <div><h3>Verbal reasoning</h3><p>Analogies, word meaning, and categories.</p></div>
+            <span class="coverage-count">6 questions</span>
+          </div>
+          <div class="coverage-row">
+            <div><h3>Spatial reasoning</h3><p>Folding, rotation, shape, and position.</p></div>
+            <span class="coverage-count">6 questions</span>
+          </div>
+          <div class="coverage-row">
+            <div><h3>Pattern recognition</h3><p>Sequences that change in less obvious ways.</p></div>
+            <span class="coverage-count">6 questions</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="shell block">
+        <h2>How it works</h2>
+        <ol class="steps">
+          <li><strong>Take the test.</strong> Tell us your age, then answer one question at a time. The countdown starts at 10 minutes, and your progress is saved on this device.</li>
+          <li><strong>Get your report.</strong> When you finish, your answers are scored across all five sections.</li>
+          <li><strong>Read your result.</strong> See where you gained and lost points, and how long you took.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="view" id="view-age" hidden>
+      <div class="shell narrow age-view">
+        <p class="eyebrow">Before you start</p>
+        <h1>How old are you?</h1>
+        <p class="lede">We pick the question set that fits your age. Your age is saved only with this attempt on this device.</p>
+
+        <form class="age-form" id="ageForm" novalidate>
+          <label for="ageInput">Your age</label>
+          <div class="age-row">
+            <input id="ageInput" name="age" type="number" inputmode="numeric" min="5" max="99" step="1" placeholder="e.g. 14" autocomplete="off">
+            <button class="button primary" type="submit">Start the test</button>
+          </div>
+          <p class="field-error" id="ageError" hidden>Enter an age between 5 and 99.</p>
+        </form>
+
+        <button class="text-button" type="button" id="ageBackBtn">Back</button>
+      </div>
+    </section>
+
+    <section class="view" id="view-test" hidden>
+      <div class="shell test-shell">
+        <div class="test-top">
+          <span class="section-tag" id="qSection">Numerical reasoning</span>
+          <span class="q-count" id="qCount">Question 1 of 30</span>
+        </div>
+        <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="30" aria-valuenow="1" id="progressBar">
+          <span id="progressFill"></span>
+        </div>
+
+        <article class="question">
+          <h1 id="qPrompt" tabindex="-1"></h1>
+          <div class="options" id="options"></div>
+          <p class="hint">Pick the best answer, then press Next. You can skip a question and come back.</p>
+          <div class="test-nav">
+            <button class="button ghost" type="button" id="backBtn">Back</button>
+            <button class="button primary" type="button" id="nextBtn">Next</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="view" id="view-paywall" hidden>
+      <div class="shell narrow paywall">
+        <p class="eyebrow">Report ready</p>
+        <h1 id="paywallTitle">Unlock your full report.</h1>
+        <p class="lede" id="paywallLede">Your answers are scored. The report stays locked until you unlock it.</p>
+
+        <div class="locked" aria-label="Locked report contents">
+          <div class="locked-row"><span>IQ score</span><span class="locked-value">&#8226;&#8226;&#8226;</span></div>
+          <div class="locked-row"><span>Percentile ranking</span><span class="locked-value">&#8226;&#8226;&#8226;</span></div>
+          <div class="locked-row"><span>Section breakdown</span><span class="locked-value">&#8226;&#8226;&#8226;</span></div>
+          <div class="locked-row"><span>Time analysis</span><span class="locked-value">&#8226;&#8226;&#8226;</span></div>
+        </div>
+
+        <div class="price-row">
+          <span class="price" id="priceLabel"></span>
+          <span class="price-note">one-time payment</span>
+        </div>
+
+        <button class="button primary wide" type="button" id="payBtn">Unlock report</button>
+        <p class="pay-status" id="payStatus" hidden></p>
+        <p class="test-mode" id="testMode">Test mode: payment is simulated, so the report unlocks without a charge.</p>
+
+        <div class="includes">
+          <h2>What you unlock</h2>
+          <ul>
+            <li>Your IQ score on this test's curve</li>
+            <li>Your estimated percentile</li>
+            <li>A breakdown of all five sections</li>
+            <li>Time used and a short interpretation</li>
+          </ul>
+        </div>
+
+        <button class="button ghost paywall-reset" type="button" id="paywallResetBtn">Back to the start</button>
+
+        <p class="fine">Practice and entertainment only. Not a clinical IQ assessment.</p>
+      </div>
+    </section>
+
+    <section class="view" id="view-result" hidden>
+      <div class="shell result-shell">
+        <p class="eyebrow">Your report</p>
+
+        <div class="score-hero">
+          <div class="score-line">
+            <span id="iqScore">?</span><span class="score-unit">IQ</span>
+            <svg class="score-stroke" viewBox="0 0 240 16" preserveAspectRatio="none" aria-hidden="true"><path d="M4 11 C 40 4, 92 14, 140 7 S 208 12, 236 6"/></svg>
+          </div>
+          <p class="band" id="bandLabel"></p>
+          <p class="percentile" id="percentile"></p>
+        </div>
+
+        <div class="stats">
+          <div><span id="rawScore"></span><small>Raw score</small></div>
+          <div><span id="timeUsed"></span><small>Time used</small></div>
+          <div><span id="percentileShort"></span><small>Percentile</small></div>
+        </div>
+
+        <section class="breakdown">
+          <h2>Section breakdown</h2>
+          <div id="sectionList"></div>
+        </section>
+
+        <p class="interpretation" id="interpretation"></p>
+
+        <div class="result-actions">
+          <button class="button ghost" type="button" id="retakeBtn">Take the test again</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <span class="brand small">
+        <img src="logo.svg" alt="" width="22" height="22">
+        <span>iqguru</span>
+      </span>
+      <span class="footer-note">Reasoning practice, made simple.</span>
+    </div>
+  </footer>
+
+  <div class="grain" aria-hidden="true"></div>
+</body>
+</html>
