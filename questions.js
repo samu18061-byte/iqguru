@@ -2,74 +2,74 @@ window.IQ_BANKS = {
     child: [
         {
             section: 'Numerical reasoning',
-            prompt: 'What number comes next? 1, 2, 3, 4, 5, ?',
-            options: ['5', '6', '7', '8'],
-            correct: 1
-        },
-        {
-            section: 'Numerical reasoning',
-            prompt: 'What number comes next? 2, 4, 6, 8, ?',
-            options: ['9', '10', '11', '12'],
-            correct: 1
-        },
-        {
-            section: 'Numerical reasoning',
-            prompt: 'What number comes next? 5, 10, 15, 20, ?',
-            options: ['22', '24', '25', '30'],
-            correct: 2
-        },
-        {
-            section: 'Numerical reasoning',
-            prompt: 'What number comes next? 10, 9, 8, 7, ?',
-            options: ['5', '6', '7', '8'],
-            correct: 1
-        },
-        {
-            section: 'Numerical reasoning',
-            prompt: 'What number comes next? 1, 3, 5, 7, ?',
-            options: ['8', '9', '10', '11'],
-            correct: 1
-        },
-        {
-            section: 'Numerical reasoning',
-            prompt: 'What is 4 times 3?',
-            options: ['10', '12', '14', '16'],
-            correct: 1
-        },
-        {
-            section: 'Logical reasoning',
-            prompt: 'All cats are animals. Is a cat an animal?',
-            options: ['Yes', 'No', 'Only at night', 'Only if it is big'],
+            prompt: 'How many fingers are on two hands?',
+            options: ['10', '5', '8', '12'],
             correct: 0
         },
         {
-            section: 'Logical reasoning',
-            prompt: 'Which animal is the biggest?',
-            options: ['Ant', 'Cat', 'Elephant', 'Mouse'],
+            section: 'Numerical reasoning',
+            prompt: 'You have 3 apples and get 2 more. How many apples do you have?',
+            options: ['4', '6', '7', '5'],
+            correct: 3
+        },
+        {
+            section: 'Numerical reasoning',
+            prompt: 'There are 4 birds on a wire. 2 fly away. How many birds stay?',
+            options: ['1', '3', '2', '4'],
             correct: 2
         },
         {
-            section: 'Logical reasoning',
-            prompt: 'Amy is older than Sam. Sam is older than Leo. Who is the youngest?',
-            options: ['Amy', 'Sam', 'Leo', 'They are all the same age'],
-            correct: 2
+            section: 'Numerical reasoning',
+            prompt: 'A box has 3 red balls and 2 blue balls. How many balls in all?',
+            options: ['6', '5', '4', '7'],
+            correct: 1
         },
         {
-            section: 'Logical reasoning',
-            prompt: 'You are facing north. You turn all the way around. Which way are you facing now?',
-            options: ['South', 'East', 'West', 'North'],
+            section: 'Numerical reasoning',
+            prompt: 'Which number is bigger, 7 or 9?',
+            options: ['9', '7', 'They are the same', 'You cannot tell'],
             correct: 0
+        },
+        {
+            section: 'Numerical reasoning',
+            prompt: 'Half of 10 is:',
+            options: ['4', '10', '6', '5'],
+            correct: 3
+        },
+        {
+            section: 'Logical reasoning',
+            prompt: 'All dogs are animals. Is a dog an animal?',
+            options: ['No', 'Only at night', 'Yes', 'Only if it is big'],
+            correct: 2
+        },
+        {
+            section: 'Logical reasoning',
+            prompt: 'A cat is bigger than a mouse. Which animal is smaller?',
+            options: ['Cat', 'Mouse', 'They are the same', 'You cannot tell'],
+            correct: 1
         },
         {
             section: 'Logical reasoning',
             prompt: 'Morning comes, then afternoon, then evening. What comes next?',
-            options: ['Morning', 'Noon', 'Night', 'Breakfast'],
+            options: ['Night', 'Morning', 'Noon', 'Breakfast'],
+            correct: 0
+        },
+        {
+            section: 'Logical reasoning',
+            prompt: 'You are facing north. You turn right. Which way are you facing?',
+            options: ['North', 'South', 'West', 'East'],
+            correct: 3
+        },
+        {
+            section: 'Logical reasoning',
+            prompt: 'A red ball is in a box. You take the ball out. What is in the box now?',
+            options: ['A yellow ball', 'A red ball', 'Nothing', 'A box'],
             correct: 2
         },
         {
             section: 'Logical reasoning',
-            prompt: 'A red ball is in a box. You take the red ball out. What is in the box now?',
-            options: ['A yellow ball', 'Nothing', 'A red ball', 'A box'],
+            prompt: 'Which is heavier, a feather or a rock?',
+            options: ['Feather', 'Rock', 'They weigh the same', 'You cannot tell'],
             correct: 1
         },
         {
@@ -80,69 +80,69 @@ window.IQ_BANKS = {
         },
         {
             section: 'Verbal reasoning',
-            prompt: 'Which one does not belong?',
-            options: ['Apple', 'Banana', 'Carrot', 'Orange'],
+            prompt: 'Which word means the opposite of big?',
+            options: ['Tall', 'Wide', 'Fast', 'Small'],
+            correct: 3
+        },
+        {
+            section: 'Verbal reasoning',
+            prompt: 'Which word means the opposite of happy?',
+            options: ['Glad', 'Funny', 'Sad', 'Fast'],
             correct: 2
         },
         {
             section: 'Verbal reasoning',
-            prompt: 'Which word means the opposite of "hot"?',
-            options: ['Cold', 'Warm', 'Sunny', 'Big'],
-            correct: 0
-        },
-        {
-            section: 'Verbal reasoning',
-            prompt: 'Which word means the opposite of "happy"?',
-            options: ['Glad', 'Sad', 'Funny', 'Fast'],
+            prompt: 'Which one is an animal?',
+            options: ['Chair', 'Dog', 'Table', 'Door'],
             correct: 1
         },
         {
             section: 'Verbal reasoning',
-            prompt: 'Which one is a shape?',
-            options: ['Circle', 'Table', 'Chair', 'Door'],
+            prompt: 'Which word rhymes with clap?',
+            options: ['Map', 'Cup', 'Dog', 'Sun'],
             correct: 0
         },
         {
             section: 'Verbal reasoning',
-            prompt: 'Which one does not belong?',
-            options: ['Red', 'Blue', 'Green', 'Seven'],
+            prompt: 'A baby dog is called a:',
+            options: ['Kitten', 'Calf', 'Chick', 'Puppy'],
             correct: 3
         },
         {
             section: 'Spatial reasoning',
             prompt: 'How many sides does a triangle have?',
-            options: ['3', '2', '4', '5'],
-            correct: 0
-        },
-        {
-            section: 'Spatial reasoning',
-            prompt: 'You fold a piece of paper in half. How many layers does it have?',
-            options: ['1', '2', '3', '4'],
-            correct: 1
+            options: ['2', '4', '3', '5'],
+            correct: 2
         },
         {
             section: 'Spatial reasoning',
             prompt: 'Which shape is round?',
-            options: ['Square', 'Triangle', 'Circle', 'Rectangle'],
+            options: ['Square', 'Circle', 'Triangle', 'Rectangle'],
+            correct: 1
+        },
+        {
+            section: 'Spatial reasoning',
+            prompt: 'How many corners does a square have?',
+            options: ['4', '2', '3', '5'],
+            correct: 0
+        },
+        {
+            section: 'Spatial reasoning',
+            prompt: 'You fold a piece of paper in half once. How many layers does it have?',
+            options: ['1', '3', '4', '2'],
+            correct: 3
+        },
+        {
+            section: 'Spatial reasoning',
+            prompt: 'Which is taller, a house or a car?',
+            options: ['Car', 'They are the same height', 'House', 'You cannot tell'],
             correct: 2
         },
         {
             section: 'Spatial reasoning',
             prompt: 'A ball rolls to your left. Which way do you look to see it?',
-            options: ['Left', 'Right', 'Up', 'Down'],
-            correct: 0
-        },
-        {
-            section: 'Spatial reasoning',
-            prompt: 'Which is taller?',
-            options: ['A house', 'A car', 'They are the same height', 'You cannot tell'],
-            correct: 0
-        },
-        {
-            section: 'Spatial reasoning',
-            prompt: 'How many corners does a square have?',
-            options: ['2', '3', '5', '4'],
-            correct: 3
+            options: ['Right', 'Left', 'Up', 'Down'],
+            correct: 1
         },
         {
             section: 'Pattern recognition',
@@ -152,32 +152,215 @@ window.IQ_BANKS = {
         },
         {
             section: 'Pattern recognition',
-            prompt: 'What number comes next? 1, 1, 2, 2, 3, ?',
-            options: ['3', '4', '5', '6'],
-            correct: 0
+            prompt: 'What number comes next? 1, 2, 1, 2, ?',
+            options: ['2', '3', '4', '1'],
+            correct: 3
         },
         {
             section: 'Pattern recognition',
             prompt: 'What color comes next? Red, blue, red, blue, ?',
-            options: ['Red', 'Blue', 'Green', 'Yellow'],
-            correct: 0
-        },
-        {
-            section: 'Pattern recognition',
-            prompt: 'What number comes next? 2, 4, 8, ?',
-            options: ['10', '12', '16', '20'],
+            options: ['Green', 'Blue', 'Red', 'Yellow'],
             correct: 2
         },
         {
             section: 'Pattern recognition',
             prompt: 'What shape comes next? Circle, square, circle, square, ?',
-            options: ['Circle', 'Square', 'Triangle', 'Star'],
+            options: ['Square', 'Circle', 'Triangle', 'Star'],
+            correct: 1
+        },
+        {
+            section: 'Pattern recognition',
+            prompt: 'What number comes next? 1, 2, 3, 4, ?',
+            options: ['5', '4', '6', '7'],
             correct: 0
         },
         {
             section: 'Pattern recognition',
-            prompt: 'What number comes next? 1, 10, 2, 20, 3, ?',
-            options: ['30', '4', '33', '40'],
+            prompt: 'What comes next? Morning, night, morning, night, ?',
+            options: ['Night', 'Noon', 'Evening', 'Morning'],
+            correct: 3
+        }
+    ],
+
+    junior: [
+        {
+            section: 'Numerical reasoning',
+            prompt: 'A pack has 6 stickers per sheet and 4 sheets. How many stickers are there?',
+            options: ['18', '24', '20', '28'],
+            correct: 1
+        },
+        {
+            section: 'Numerical reasoning',
+            prompt: 'A box holds 8 pencils. How many boxes are needed to hold 30 pencils?',
+            options: ['4', '3', '5', '6'],
+            correct: 0
+        },
+        {
+            section: 'Numerical reasoning',
+            prompt: 'You buy 3 notebooks at $2 each and pay with $10. How much change do you get?',
+            options: ['$2', '$5', '$6', '$4'],
+            correct: 3
+        },
+        {
+            section: 'Numerical reasoning',
+            prompt: 'Sam is 9. His sister is 4 years older. How old will his sister be in 3 years?',
+            options: ['12', '13', '16', '15'],
+            correct: 2
+        },
+        {
+            section: 'Numerical reasoning',
+            prompt: 'A class of 24 is split into groups of 4. How many groups are there?',
+            options: ['4', '6', '5', '8'],
+            correct: 1
+        },
+        {
+            section: 'Numerical reasoning',
+            prompt: 'A train leaves at 3:15 and arrives 45 minutes later. At what time does it arrive?',
+            options: ['4:00', '3:45', '3:50', '4:15'],
+            correct: 0
+        },
+        {
+            section: 'Logical reasoning',
+            prompt: 'All birds have wings. A robin is a bird. What follows?',
+            options: ['It cannot fly', 'It is a mammal', 'Nothing can be concluded', 'It has wings'],
+            correct: 3
+        },
+        {
+            section: 'Logical reasoning',
+            prompt: 'Ben is older than Zara. Zara is older than Eli. Who is oldest?',
+            options: ['Zara', 'Eli', 'Ben', 'They are the same age'],
+            correct: 2
+        },
+        {
+            section: 'Logical reasoning',
+            prompt: 'You are facing north and turn right once. Which way are you facing?',
+            options: ['North', 'East', 'South', 'West'],
+            correct: 1
+        },
+        {
+            section: 'Logical reasoning',
+            prompt: 'Some fruit is red. An apple is a fruit. Does it follow that the apple is red?',
+            options: ['No', 'Yes', 'Only if it is ripe', 'Only apples are red'],
+            correct: 0
+        },
+        {
+            section: 'Logical reasoning',
+            prompt: 'Today is Monday. What day is it the day after tomorrow?',
+            options: ['Tuesday', 'Thursday', 'Sunday', 'Wednesday'],
+            correct: 3
+        },
+        {
+            section: 'Logical reasoning',
+            prompt: 'A bag holds a red cube, a blue cube, and a red ball. You pull out the red cube. What is left in the bag?',
+            options: ['Only blue cubes', 'Only red things', 'A blue cube and a red ball', 'A blue ball and a red cube'],
+            correct: 2
+        },
+        {
+            section: 'Verbal reasoning',
+            prompt: 'Dog is to puppy as cat is to:',
+            options: ['Puppy', 'Kitten', 'Cub', 'Chick'],
+            correct: 1
+        },
+        {
+            section: 'Verbal reasoning',
+            prompt: 'Bird is to sky as fish is to:',
+            options: ['Water', 'Nest', 'Tree', 'Grass'],
+            correct: 0
+        },
+        {
+            section: 'Verbal reasoning',
+            prompt: 'Which word means the opposite of wet?',
+            options: ['Damp', 'Cold', 'Soft', 'Dry'],
+            correct: 3
+        },
+        {
+            section: 'Verbal reasoning',
+            prompt: 'Which word means the opposite of early?',
+            options: ['Fast', 'Slow', 'Late', 'Soon'],
+            correct: 2
+        },
+        {
+            section: 'Verbal reasoning',
+            prompt: 'Which one does not belong?',
+            options: ['Hammer', 'Chair', 'Saw', 'Drill'],
+            correct: 1
+        },
+        {
+            section: 'Verbal reasoning',
+            prompt: 'Which word means the same as begin?',
+            options: ['Start', 'Stop', 'End', 'Wait'],
+            correct: 0
+        },
+        {
+            section: 'Spatial reasoning',
+            prompt: 'How many sides does a triangle have?',
+            options: ['2', '4', '5', '3'],
+            correct: 3
+        },
+        {
+            section: 'Spatial reasoning',
+            prompt: 'You fold a piece of paper in half once. How many layers does it have?',
+            options: ['1', '3', '2', '4'],
+            correct: 2
+        },
+        {
+            section: 'Spatial reasoning',
+            prompt: 'How many small squares fit inside a 3 by 3 grid?',
+            options: ['6', '9', '8', '12'],
+            correct: 1
+        },
+        {
+            section: 'Spatial reasoning',
+            prompt: 'Two squares are joined along one full side. How many corners does the joined shape have?',
+            options: ['4', '6', '7', '8'],
+            correct: 0
+        },
+        {
+            section: 'Spatial reasoning',
+            prompt: 'How many faces does a cube have?',
+            options: ['4', '5', '8', '6'],
+            correct: 3
+        },
+        {
+            section: 'Spatial reasoning',
+            prompt: 'You are facing the flag. You turn all the way around. What do you see?',
+            options: ['The sky', 'Your shadow', 'The flag', 'Nothing'],
+            correct: 2
+        },
+        {
+            section: 'Pattern recognition',
+            prompt: 'What number comes next? 1, 3, 5, 7, ?',
+            options: ['8', '9', '10', '11'],
+            correct: 1
+        },
+        {
+            section: 'Pattern recognition',
+            prompt: 'What number comes next? 2, 4, 8, ?',
+            options: ['16', '10', '12', '20'],
+            correct: 0
+        },
+        {
+            section: 'Pattern recognition',
+            prompt: 'What number comes next? 5, 10, 15, ?',
+            options: ['18', '22', '25', '20'],
+            correct: 3
+        },
+        {
+            section: 'Pattern recognition',
+            prompt: 'What color comes next? Red, green, blue, red, green, ?',
+            options: ['Green', 'Red', 'Blue', 'Yellow'],
+            correct: 2
+        },
+        {
+            section: 'Pattern recognition',
+            prompt: 'What letter comes next? A, C, E, G, ?',
+            options: ['H', 'I', 'J', 'K'],
+            correct: 1
+        },
+        {
+            section: 'Pattern recognition',
+            prompt: 'What number comes next? 1, 1, 2, 2, 3, ?',
+            options: ['3', '4', '5', '6'],
             correct: 0
         }
     ],
@@ -185,147 +368,147 @@ window.IQ_BANKS = {
     teen: [
         {
             section: 'Numerical reasoning',
-            prompt: 'What number comes next? 4, 8, 12, 16, ?',
-            options: ['18', '20', '22', '24'],
+            prompt: 'A pizza is cut into 8 equal slices. You eat 3. What percent of the pizza is left?',
+            options: ['37.5%', '50%', '62.5%', '75%'],
+            correct: 2
+        },
+        {
+            section: 'Numerical reasoning',
+            prompt: 'A phone costs $240 and is reduced by 15%. What is the new price?',
+            options: ['$196', '$204', '$216', '$225'],
             correct: 1
         },
         {
             section: 'Numerical reasoning',
-            prompt: 'What number comes next? 3, 6, 12, 24, ?',
-            options: ['36', '42', '48', '54'],
+            prompt: 'A cyclist rides 45 km in 3 hours. At the same speed, how far does the cyclist ride in 5 hours?',
+            options: ['75 km', '60 km', '90 km', '100 km'],
+            correct: 0
+        },
+        {
+            section: 'Numerical reasoning',
+            prompt: 'The average of four numbers is 15. Three of them are 10, 14, and 18. What is the fourth number?',
+            options: ['16', '17', '20', '18'],
+            correct: 3
+        },
+        {
+            section: 'Numerical reasoning',
+            prompt: 'A bag has 12 red and 18 blue marbles. What fraction of the marbles is red?',
+            options: ['1/3', '1/2', '2/5', '3/5'],
             correct: 2
         },
         {
             section: 'Numerical reasoning',
-            prompt: 'What number comes next? 2, 5, 9, 14, 20, ?',
-            options: ['25', '26', '27', '28'],
-            correct: 2
-        },
-        {
-            section: 'Numerical reasoning',
-            prompt: 'What number comes next? 1, 8, 27, 64, ?',
-            options: ['100', '121', '125', '144'],
-            correct: 2
-        },
-        {
-            section: 'Numerical reasoning',
-            prompt: 'What number comes next? 100, 50, 25, 12.5, ?',
-            options: ['6', '6.25', '6.5', '7'],
+            prompt: 'Two pumps fill a pool in 6 hours. Pump A alone takes 10 hours. How long does pump B alone take?',
+            options: ['12 hours', '15 hours', '14 hours', '16 hours'],
             correct: 1
-        },
-        {
-            section: 'Numerical reasoning',
-            prompt: 'What number comes next? 5, 11, 23, 47, ?',
-            options: ['91', '93', '95', '99'],
-            correct: 2
         },
         {
             section: 'Logical reasoning',
-            prompt: 'All phones are devices. This object is a phone. What can you conclude?',
-            options: ['It is a device.', 'It is not a device.', 'All devices are phones.', 'Nothing can be concluded.'],
+            prompt: 'All runners are athletes. Some athletes are swimmers. Which statement must be true?',
+            options: ['Some swimmers are athletes', 'All swimmers are runners', 'Some runners are swimmers', 'No runners are swimmers'],
             correct: 0
         },
         {
             section: 'Logical reasoning',
-            prompt: 'If it snows, school closes. School is open today. What can you conclude?',
-            options: ['It snowed.', 'It rained.', 'It did not snow.', 'School will close later.'],
+            prompt: 'The four friends are ranked by height. Ella is taller than Finn. Finn is taller than Gus. Hana is shorter than Gus. Who is shortest?',
+            options: ['Ella', 'Finn', 'Gus', 'Hana'],
+            correct: 3
+        },
+        {
+            section: 'Logical reasoning',
+            prompt: 'If the lights are on, someone is home. The lights are off. What follows?',
+            options: ['Nobody is home', 'Someone is home', 'Nothing can be concluded', 'The house is empty'],
             correct: 2
         },
         {
             section: 'Logical reasoning',
-            prompt: 'Mia is 2 years older than Noah. Noah is 3 years younger than Olivia. Who is oldest?',
-            options: ['Mia', 'Noah', 'Olivia', 'Mia and Olivia are the same age'],
-            correct: 2
-        },
-        {
-            section: 'Logical reasoning',
-            prompt: 'A bat and a ball cost $1.10 together. The bat costs $1.00 more than the ball. How much is the ball?',
-            options: ['$0.10', '$0.05', '$0.01', '$0.50'],
+            prompt: 'Today is Saturday. What day will it be 40 days from now?',
+            options: ['Tuesday', 'Thursday', 'Wednesday', 'Friday'],
             correct: 1
         },
         {
             section: 'Logical reasoning',
-            prompt: 'Today is Friday. What day was it 10 days ago?',
-            options: ['Monday', 'Tuesday', 'Wednesday', 'Thursday'],
-            correct: 1
-        },
-        {
-            section: 'Logical reasoning',
-            prompt: 'How many minutes are in 2.5 hours?',
-            options: ['120', '150', '180', '250'],
-            correct: 1
-        },
-        {
-            section: 'Verbal reasoning',
-            prompt: 'The word "rapid" most nearly means:',
-            options: ['Fast', 'Slow', 'Quiet', 'Late'],
+            prompt: 'A key is hidden in one of two places. Statement A: the key is in the drawer. Statement B: the key is not in the drawer. Statement C: the key is in the box. Exactly one statement is true. Which statement must be true?',
+            options: ['The key is not in the box', 'The key is in the drawer', 'The key is in the box', 'The key is not in the drawer'],
             correct: 0
         },
         {
-            section: 'Verbal reasoning',
-            prompt: 'Which one does not belong?',
-            options: ['Guitar', 'Violin', 'Flute', 'Painting'],
+            section: 'Logical reasoning',
+            prompt: 'All the students who passed studied. Mia did not study. What follows?',
+            options: ['Mia passed', 'Mia studied', 'Nothing follows', 'Mia did not pass'],
             correct: 3
         },
         {
             section: 'Verbal reasoning',
-            prompt: 'The word "reluctant" most nearly means:',
-            options: ['Eager', 'Unwilling', 'Angry', 'Tired'],
-            correct: 1
-        },
-        {
-            section: 'Verbal reasoning',
-            prompt: 'Ocean is to water as desert is to:',
-            options: ['Sand', 'Tree', 'Fish', 'Cloud'],
-            correct: 0
-        },
-        {
-            section: 'Verbal reasoning',
-            prompt: 'Which word is the opposite of "expand"?',
-            options: ['Grow', 'Open', 'Shrink', 'Stretch'],
+            prompt: 'Glove is to hand as boot is to:',
+            options: ['Leg', 'Sock', 'Foot', 'Shoe'],
             correct: 2
         },
         {
             section: 'Verbal reasoning',
-            prompt: 'Teacher is to school as doctor is to:',
-            options: ['Chef : food', 'Doctor : hospital', 'Driver : car', 'Artist : paint'],
+            prompt: 'The word vivid most nearly means:',
+            options: ['Dull', 'Clear and lively', 'Silent', 'Heavy'],
+            correct: 1
+        },
+        {
+            section: 'Verbal reasoning',
+            prompt: 'Which one does not belong?',
+            options: ['Trumpet', 'Violin', 'Cello', 'Guitar'],
+            correct: 0
+        },
+        {
+            section: 'Verbal reasoning',
+            prompt: 'Which word can be formed using only the letters of ORANGE?',
+            options: ['Grape', 'Angle', 'Garden', 'Range'],
+            correct: 3
+        },
+        {
+            section: 'Verbal reasoning',
+            prompt: 'Which word is most opposite in meaning to generous?',
+            options: ['Kind', 'Wealthy', 'Stingy', 'Helpful'],
+            correct: 2
+        },
+        {
+            section: 'Verbal reasoning',
+            prompt: 'Wool is to sheep as silk is to:',
+            options: ['Spider', 'Silkworm', 'Cotton', 'Bee'],
             correct: 1
         },
         {
             section: 'Spatial reasoning',
-            prompt: 'How many edges does a cube have?',
-            options: ['6', '8', '12', '16'],
-            correct: 2
-        },
-        {
-            section: 'Spatial reasoning',
-            prompt: 'A square sheet is folded in half twice, then one hole is punched through all layers. How many holes are visible when unfolded?',
-            options: ['1', '2', '4', '8'],
-            correct: 2
-        },
-        {
-            section: 'Spatial reasoning',
-            prompt: 'A clock shows 9:00. What is the angle between the hour and minute hands?',
-            options: ['45 degrees', '90 degrees', '120 degrees', '180 degrees'],
-            correct: 1
-        },
-        {
-            section: 'Spatial reasoning',
-            prompt: 'An arrow points east. Turn it 90 degrees counterclockwise. Where does it point?',
-            options: ['North', 'South', 'East', 'West'],
+            prompt: 'A cube is painted on all faces and cut into 27 equal smaller cubes. How many small cubes have exactly one painted face?',
+            options: ['6', '8', '12', '24'],
             correct: 0
         },
         {
             section: 'Spatial reasoning',
-            prompt: 'How many faces does a cube have?',
-            options: ['6', '8', '12', '4'],
+            prompt: 'A square sheet is folded in half twice. One hole is punched through all layers. How many holes are visible when unfolded?',
+            options: ['1', '2', '8', '4'],
+            correct: 3
+        },
+        {
+            section: 'Spatial reasoning',
+            prompt: 'A 3 by 3 by 3 stack has its center cube removed. How many small cubes are left?',
+            options: ['24', '25', '26', '27'],
+            correct: 2
+        },
+        {
+            section: 'Spatial reasoning',
+            prompt: 'A clock shows 3:15. What is the smaller angle between the hour hand and the minute hand?',
+            options: ['0 degrees', '7.5 degrees', '15 degrees', '30 degrees'],
+            correct: 1
+        },
+        {
+            section: 'Spatial reasoning',
+            prompt: 'You face south, turn 90 degrees clockwise, then 180 degrees. Which way are you facing now?',
+            options: ['East', 'North', 'South', 'West'],
             correct: 0
         },
         {
             section: 'Spatial reasoning',
-            prompt: 'A shape has six sides. It is a:',
-            options: ['Pentagon', 'Hexagon', 'Octagon', 'Square'],
-            correct: 1
+            prompt: 'An arrow points northeast. Turn it 90 degrees counterclockwise. Where does it point?',
+            options: ['North', 'Southeast', 'West', 'Northwest'],
+            correct: 3
         },
         {
             section: 'Pattern recognition',
@@ -341,225 +524,211 @@ window.IQ_BANKS = {
         },
         {
             section: 'Pattern recognition',
-            prompt: 'What number comes next? 3, 6, 11, 18, 27, ?',
-            options: ['36', '37', '38', '40'],
-            correct: 2
-        },
-        {
-            section: 'Pattern recognition',
             prompt: 'What number comes next? 64, 32, 16, 8, ?',
             options: ['4', '2', '6', '0'],
             correct: 0
         },
         {
             section: 'Pattern recognition',
-            prompt: 'What letter comes next? A, B, D, G, K, ?',
-            options: ['N', 'O', 'P', 'Q'],
+            prompt: 'What number comes next? 3, 6, 11, 18, 27, ?',
+            options: ['36', '37', '40', '38'],
+            correct: 3
+        },
+        {
+            section: 'Pattern recognition',
+            prompt: 'What number comes next? 2, 5, 10, 17, ?',
+            options: ['24', '25', '26', '28'],
             correct: 2
         },
         {
             section: 'Pattern recognition',
-            prompt: 'What number comes next? 1, 2, 4, 7, 11, ?',
-            options: ['14', '15', '16', '17'],
-            correct: 2
+            prompt: 'What letter comes next? A, C, F, J, ?',
+            options: ['M', 'O', 'N', 'P'],
+            correct: 1
         }
     ],
 
     adult: [
         {
             section: 'Numerical reasoning',
+            prompt: 'In a class the ratio of girls to boys is 3 to 2. There are 30 students. How many girls are there?',
+            options: ['12', '15', '20', '18'],
+            correct: 3
+        },
+        {
+            section: 'Numerical reasoning',
+            prompt: 'A train travels 180 km in 2 hours 15 minutes. What is its average speed?',
+            options: ['72 km/h', '75 km/h', '80 km/h', '90 km/h'],
+            correct: 2
+        },
+        {
+            section: 'Numerical reasoning',
+            prompt: 'The average of five numbers is 12. Four of them are 8, 10, 11, and 15. What is the fifth number?',
+            options: ['14', '16', '15', '18'],
+            correct: 1
+        },
+        {
+            section: 'Numerical reasoning',
+            prompt: 'Three workers build a wall in 12 days. At the same rate, how long do four workers take?',
+            options: ['9 days', '8 days', '10 days', '16 days'],
+            correct: 0
+        },
+        {
+            section: 'Numerical reasoning',
+            prompt: 'A jacket costs $80. It is discounted by 25%, then the sale price is discounted by a further 10%. What is the final price?',
+            options: ['$52', '$56', '$58', '$54'],
+            correct: 3
+        },
+        {
+            section: 'Numerical reasoning',
+            prompt: 'A car worth $18,000 loses 20% of its value each year. What is it worth after two years?',
+            options: ['$10,800', '$12,240', '$11,520', '$14,400'],
+            correct: 2
+        },
+        {
+            section: 'Logical reasoning',
+            prompt: 'In a race, Ana finished ahead of Bo but behind Cy. Dee finished ahead of Cy. Who finished first?',
+            options: ['Ana', 'Dee', 'Bo', 'Cy'],
+            correct: 1
+        },
+        {
+            section: 'Logical reasoning',
+            prompt: 'R is older than S. T is younger than S. U is older than R. Who is the second oldest?',
+            options: ['R', 'S', 'T', 'U'],
+            correct: 0
+        },
+        {
+            section: 'Logical reasoning',
+            prompt: 'All architects are planners. Some planners are cyclists. Which statement must be true?',
+            options: ['All planners are architects', 'No architects are cyclists', 'Some architects are cyclists', 'Some cyclists are planners'],
+            correct: 3
+        },
+        {
+            section: 'Logical reasoning',
+            prompt: 'If a document is encrypted, it cannot be read without a key. This document can be read without a key. What follows?',
+            options: ['It is encrypted', 'It may or may not be encrypted', 'It is not encrypted', 'Nothing follows'],
+            correct: 2
+        },
+        {
+            section: 'Logical reasoning',
+            prompt: 'On an island, every inhabitant either always lies or always tells the truth. A says: B and I are both liars. What can you conclude?',
+            options: ['Both are liars', 'A is a liar and B tells the truth', 'Both tell the truth', 'A tells the truth and B is a liar'],
+            correct: 1
+        },
+        {
+            section: 'Logical reasoning',
+            prompt: 'Every card has a number on one side and a letter on the other. The cards show 4, 7, A, and D. Rule: if a card has a vowel on one side, it has an even number on the other. Which cards must be turned over to test the rule?',
+            options: ['A and 7', 'A only', 'A and 4', '4 and D'],
+            correct: 0
+        },
+        {
+            section: 'Verbal reasoning',
+            prompt: 'Sculptor is to chisel as surgeon is to:',
+            options: ['Brush', 'Canvas', 'Stethoscope', 'Scalpel'],
+            correct: 3
+        },
+        {
+            section: 'Verbal reasoning',
+            prompt: 'The word candid most nearly means:',
+            options: ['Secretive', 'Careful', 'Frank', 'Bitter'],
+            correct: 2
+        },
+        {
+            section: 'Verbal reasoning',
+            prompt: 'Which one does not belong?',
+            options: ['Ephemeral', 'Durable', 'Fleeting', 'Transient'],
+            correct: 1
+        },
+        {
+            section: 'Verbal reasoning',
+            prompt: 'Scarce is to abundant as rare is to:',
+            options: ['Common', 'Plentiful', 'Frequent', 'Numerous'],
+            correct: 0
+        },
+        {
+            section: 'Verbal reasoning',
+            prompt: 'Meticulous is to careless as frugal is to:',
+            options: ['Thrifty', 'Wealthy', 'Cautious', 'Wasteful'],
+            correct: 3
+        },
+        {
+            section: 'Verbal reasoning',
+            prompt: 'A laconic person speaks:',
+            options: ['At length', 'Angrily', 'Very little', 'In riddles'],
+            correct: 2
+        },
+        {
+            section: 'Spatial reasoning',
+            prompt: 'A clock shows 6:30. What time does its mirror image show?',
+            options: ['6:30', '5:30', '7:30', '12:30'],
+            correct: 1
+        },
+        {
+            section: 'Spatial reasoning',
+            prompt: 'A square sheet is folded in half twice. One hole is punched through all four layers, not on any fold. How many holes are visible when unfolded?',
+            options: ['4', '2', '3', '8'],
+            correct: 0
+        },
+        {
+            section: 'Spatial reasoning',
+            prompt: 'You face northeast. Turn 135 degrees clockwise. Which way are you facing?',
+            options: ['East', 'Southeast', 'Southwest', 'South'],
+            correct: 3
+        },
+        {
+            section: 'Spatial reasoning',
+            prompt: 'A cube is painted on all faces and cut into 64 equal smaller cubes. How many small cubes have exactly two painted faces?',
+            options: ['8', '12', '24', '36'],
+            correct: 2
+        },
+        {
+            section: 'Spatial reasoning',
+            prompt: 'Three faces of a cube meet at one corner. Those three faces are painted, and the cube is cut into 27 equal smaller cubes. How many small cubes have exactly two painted faces?',
+            options: ['1', '3', '2', '6'],
+            correct: 1
+        },
+        {
+            section: 'Spatial reasoning',
+            prompt: 'A rectangular box measures 4 cm by 3 cm by 2 cm. What is the length of the longest straight rod that fits inside?',
+            options: ['5.4 cm', '4.5 cm', '5.0 cm', '6.0 cm'],
+            correct: 0
+        },
+        {
+            section: 'Pattern recognition',
+            prompt: 'What number comes next? 1, 1, 2, 3, 5, 8, ?',
+            options: ['11', '12', '14', '13'],
+            correct: 3
+        },
+        {
+            section: 'Pattern recognition',
             prompt: 'What number comes next? 2, 6, 12, 20, 30, ?',
-            options: ['40', '42', '44', '46'],
-            correct: 1
-        },
-        {
-            section: 'Numerical reasoning',
-            prompt: 'What number comes next? 3, 9, 27, 81, ?',
-            options: ['162', '216', '243', '324'],
-            correct: 2
-        },
-        {
-            section: 'Numerical reasoning',
-            prompt: 'What number comes next? 1, 4, 9, 16, 25, ?',
-            options: ['30', '32', '34', '36'],
-            correct: 3
-        },
-        {
-            section: 'Numerical reasoning',
-            prompt: 'What number comes next? 5, 8, 14, 23, 35, ?',
-            options: ['47', '49', '50', '52'],
-            correct: 2
-        },
-        {
-            section: 'Numerical reasoning',
-            prompt: 'What number comes next? 2, 3, 5, 8, 13, ?',
-            options: ['18', '20', '21', '23'],
-            correct: 2
-        },
-        {
-            section: 'Numerical reasoning',
-            prompt: 'What number comes next? 7, 10, 16, 25, 37, ?',
-            options: ['47', '50', '52', '55'],
-            correct: 2
-        },
-        {
-            section: 'Logical reasoning',
-            prompt: 'All glims are toves. All toves are blicks. Which statement must be true?',
-            options: [
-                'All blicks are glims.',
-                'All glims are blicks.',
-                'Some toves are not blicks.',
-                'No glims are blicks.'
-            ],
-            correct: 1
-        },
-        {
-            section: 'Logical reasoning',
-            prompt: 'No zims are yaks. All xols are yaks. Which statement must be true?',
-            options: [
-                'No xols are zims.',
-                'Some xols are zims.',
-                'All zims are xols.',
-                'Some yaks are zims.'
-            ],
-            correct: 0
-        },
-        {
-            section: 'Logical reasoning',
-            prompt: 'Anna is taller than Ben. Cara is shorter than Ben. Dev is taller than Anna. Who is the shortest?',
-            options: ['Anna', 'Ben', 'Cara', 'Dev'],
-            correct: 2
-        },
-        {
-            section: 'Logical reasoning',
-            prompt: 'If it rains, the field is wet. The field is wet. Therefore it rained. How would you judge this conclusion?',
-            options: [
-                'It is valid.',
-                'It is invalid, because the field could be wet for another reason.',
-                'It is valid only in winter.',
-                'It is invalid, because rain never makes a field wet.'
-            ],
-            correct: 1
-        },
-        {
-            section: 'Logical reasoning',
-            prompt: 'Today is Wednesday. What day will it be in 100 days?',
-            options: ['Thursday', 'Friday', 'Saturday', 'Sunday'],
-            correct: 1
-        },
-        {
-            section: 'Logical reasoning',
-            prompt: 'A clock shows 3:15. What is the smaller angle between the hour hand and the minute hand?',
-            options: ['0 degrees', '7.5 degrees', '15 degrees', '30 degrees'],
-            correct: 1
-        },
-        {
-            section: 'Verbal reasoning',
-            prompt: 'Book is to reading as fork is to:',
-            options: ['Cooking', 'Eating', 'Cutting', 'Serving'],
-            correct: 1
-        },
-        {
-            section: 'Verbal reasoning',
-            prompt: 'Which one does not belong?',
-            options: ['Copper', 'Iron', 'Granite', 'Silver'],
-            correct: 2
-        },
-        {
-            section: 'Verbal reasoning',
-            prompt: 'Bird is to nest as bee is to:',
-            options: ['Honey', 'Flower', 'Hive', 'Sting'],
-            correct: 2
-        },
-        {
-            section: 'Verbal reasoning',
-            prompt: 'The word "candid" most nearly means:',
-            options: ['Secretive', 'Frank', 'Careful', 'Bitter'],
-            correct: 1
-        },
-        {
-            section: 'Verbal reasoning',
-            prompt: 'The word "ephemeral" most nearly means:',
-            options: ['Short-lived', 'Beautiful', 'Ancient', 'Fragile'],
-            correct: 0
-        },
-        {
-            section: 'Verbal reasoning',
-            prompt: 'Which one does not belong?',
-            options: ['Triangle', 'Square', 'Circle', 'Cube'],
-            correct: 3
-        },
-        {
-            section: 'Spatial reasoning',
-            prompt: 'A cube is painted on all faces and cut into 27 equal smaller cubes. How many small cubes have exactly two painted faces?',
-            options: ['6', '8', '12', '24'],
-            correct: 2
-        },
-        {
-            section: 'Spatial reasoning',
-            prompt: 'An arrow points north. Turn it 90 degrees clockwise, then 180 degrees. Where does it point now?',
-            options: ['South', 'East', 'West', 'North'],
-            correct: 2
-        },
-        {
-            section: 'Spatial reasoning',
-            prompt: 'A square sheet is folded in half twice, then one hole is punched through all layers away from the folds. How many holes are visible when unfolded?',
-            options: ['1', '2', '4', '8'],
-            correct: 2
-        },
-        {
-            section: 'Spatial reasoning',
-            prompt: 'A clock shows 6:30. What time does it show in a mirror?',
-            options: ['5:30', '6:30', '7:30', '12:30'],
-            correct: 0
-        },
-        {
-            section: 'Spatial reasoning',
-            prompt: 'A square sheet is folded once along a diagonal. The folded shape is:',
-            options: ['A square', 'A rectangle', 'A triangle', 'A pentagon'],
-            correct: 2
-        },
-        {
-            section: 'Spatial reasoning',
-            prompt: 'Which shape has eight sides?',
-            options: ['Pentagon', 'Hexagon', 'Octagon', 'Decagon'],
-            correct: 2
-        },
-        {
-            section: 'Pattern recognition',
-            prompt: 'What comes next? 1, 11, 21, 1211, 111221, ?',
-            options: ['1112221', '312211', '122111', '212211'],
-            correct: 1
-        },
-        {
-            section: 'Pattern recognition',
-            prompt: 'What letter comes next? A, C, F, J, O, ?',
-            options: ['S', 'T', 'U', 'V'],
-            correct: 2
-        },
-        {
-            section: 'Pattern recognition',
-            prompt: 'What number comes next? 1, 2, 6, 24, 120, ?',
-            options: ['240', '480', '600', '720'],
-            correct: 3
-        },
-        {
-            section: 'Pattern recognition',
-            prompt: 'What letter comes next? Z, X, V, T, ?',
-            options: ['S', 'R', 'Q', 'P'],
-            correct: 1
-        },
-        {
-            section: 'Pattern recognition',
-            prompt: 'What number comes next? 2, 5, 10, 17, 26, ?',
-            options: ['35', '36', '37', '38'],
+            options: ['40', '44', '42', '46'],
             correct: 2
         },
         {
             section: 'Pattern recognition',
             prompt: 'What number comes next? 3, 7, 15, 31, ?',
-            options: ['47', '55', '63', '127'],
+            options: ['55', '63', '47', '127'],
+            correct: 1
+        },
+        {
+            section: 'Pattern recognition',
+            prompt: 'What letter comes next? A, C, F, J, O, ?',
+            options: ['U', 'S', 'T', 'V'],
+            correct: 0
+        },
+        {
+            section: 'Pattern recognition',
+            prompt: 'What comes next? AZ, BY, CX, ?',
+            options: ['DV', 'EW', 'DX', 'DW'],
+            correct: 3
+        },
+        {
+            section: 'Pattern recognition',
+            prompt: 'What number comes next? 1, 2, 6, 24, 120, ?',
+            options: ['240', '480', '720', '600'],
             correct: 2
         }
     ]
+
 };
