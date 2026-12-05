@@ -6,7 +6,7 @@
     var CONFIG = window.IQ_CONFIG || { price: '$4.99', paymentLink: '' };
     var PRICE = CONFIG.price || '$4.99';
     var TEST_SECONDS = 10 * 60;
-    var SESSION_KEY = 'iqguru_session_v1';
+    var SESSION_KEY = 'iqguru_session_v2';
     var RESULT_KEY = 'iqguru_result_v1';
     var UNLOCK_KEY = 'iqguru_unlocked_v1';
 
@@ -120,7 +120,8 @@
     }
 
     function bankKeyForAge(age) {
-        if (age <= 12) return 'child';
+        if (age <= 8) return 'child';
+        if (age <= 12) return 'junior';
         if (age <= 17) return 'teen';
         return 'adult';
     }
